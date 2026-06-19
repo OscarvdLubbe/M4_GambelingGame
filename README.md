@@ -14,6 +14,5 @@ je draait constant en je kunt vrij bewegen door het level<p>
 ![](/Fotos/BumperYes.gif)
 Het ornaje block(de bumpers)veranderen de directie van de stok
 
-## Wall/Damage
-
-## Healing pads
+## Wall/Damage en Healing pads en camera movement
+![](/Fotos/animationUnityCarercter.gif)
